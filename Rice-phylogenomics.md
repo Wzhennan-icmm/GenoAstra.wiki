@@ -95,11 +95,13 @@ IQ-TREE 2.0.7 used GTR+G, seed 37 and 1,000 ultrafast bootstrap replicates. All 
 
 The 11 assemblies contributed 132 nuclear chromosomes totaling 3,627,335,998 bp. Ten comparisons against Nipponbare and ten between adjacent rows shared one pair, giving 19 distinct comparisons. The one-to-one filtered alignments yielded **4,971 blocks** with a minimum span of 100 kb on both genomes and a maximum chaining gap of 250 kb.
 
-![Chromosome synteny across the eleven assemblies with 882 blocks linking adjacent rows](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/9635dc3825ca147abc974b34f86dbd875c16bb38/docs/wiki/rice/Rice-synteny.png)
+![Chromosome synteny across 11 assemblies, showing 882 ribbons in the Estuary palette](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/6bd06ffaf241287a1a6474cc94df020407d901a4/docs/wiki/rice/palettes/Rice-estuary.png)
 
-**Figure 2.** Each row represents an assembly and each column a chromosome number. Ribbons connect adjacent assemblies. Teal and orange mark forward and reverse blocks between chromosomes with the same number. Purple and magenta mark the corresponding orientations between different chromosome numbers.
+**Figure 2. Chromosome synteny in the Estuary palette.** Rows represent assemblies and columns represent chromosome numbers. Between adjacent rows, blue (773 forward) and amber (14 reverse) connect chromosomes with the same number. Sea green (46 forward) and burgundy (49 reverse) connect different numbers. Matching numbers describe the labels on the assemblies and do not establish orthology.
 
 The ten adjacent comparisons yielded 2,939 blocks. The plot shows the 882 blocks with at least 250 kb of summed aligned reference sequence, including 63 in reverse orientation. A block can span unaligned gaps. Reverse orientation alone does not establish an inversion.
+
+[Full-size PNG](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/6bd06ffaf241287a1a6474cc94df020407d901a4/docs/wiki/rice/palettes/Rice-estuary.png) · [Vector PDF](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/6bd06ffaf241287a1a6474cc94df020407d901a4/docs/wiki/rice/palettes/Rice-estuary.pdf) · [Compare six palettes](#synteny-ribbon-palettes) · [Original figure](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/9635dc3825ca147abc974b34f86dbd875c16bb38/docs/wiki/rice/Rice-synteny.png)
 
 Ten assemblies came from Ensembl Plants release 62. We obtained *O. longistaminata* W11 from NCBI. The baseline analysis used one assembly per species.
 
@@ -116,6 +118,29 @@ Ten assemblies came from Ensembl Plants release 62. We obtained *O. longistamina
 | Opun | *O. punctata* | BB | GCA_000573905.1 |
 | Obra | *O. brachyantha* | FF | GCA_000231095.2 |
 | Lper | *Leersia perrieri* | Outgroup | GCA_000325765.3 |
+
+### Synteny ribbon palettes
+
+图 2 采用雾蓝与琥珀配色。下图并排展示相同区域，便于比较六套配色。每一版全图都保留了相同的 882 个共线性区块、坐标、方向和物种顺序。
+
+All six panels show chromosomes 1–6 from *O. rufipogon* through *O. glaberrima*. Follow a ribbon across panels to compare contrast where the blocks cross. The downloads show all 12 chromosomes in all 11 assemblies.
+
+![The same rice chromosome intervals in Estuary, Meadow, Dusk, Clay, Blue and vermilion, and Classic](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/6bd06ffaf241287a1a6474cc94df020407d901a4/docs/wiki/rice/palettes/Rice-gallery.png)
+
+| Palette | Option for `--ribbon-palette` | Full figure | Vector figure |
+| --- | --- | --- | --- |
+| Estuary · 雾蓝与琥珀 | `estuary` | [PNG](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/6bd06ffaf241287a1a6474cc94df020407d901a4/docs/wiki/rice/palettes/Rice-estuary.png) | [PDF](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/6bd06ffaf241287a1a6474cc94df020407d901a4/docs/wiki/rice/palettes/Rice-estuary.pdf) |
+| Meadow · 松绿与杏橙 | `meadow` | [PNG](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/6bd06ffaf241287a1a6474cc94df020407d901a4/docs/wiki/rice/palettes/Rice-meadow.png) | [PDF](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/6bd06ffaf241287a1a6474cc94df020407d901a4/docs/wiki/rice/palettes/Rice-meadow.pdf) |
+| Dusk · 藤紫与月金 | `dusk` | [PNG](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/6bd06ffaf241287a1a6474cc94df020407d901a4/docs/wiki/rice/palettes/Rice-dusk.png) | [PDF](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/6bd06ffaf241287a1a6474cc94df020407d901a4/docs/wiki/rice/palettes/Rice-dusk.pdf) |
+| Clay · 赭红与湖蓝 | `clay` | [PNG](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/6bd06ffaf241287a1a6474cc94df020407d901a4/docs/wiki/rice/palettes/Rice-clay.png) | [PDF](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/6bd06ffaf241287a1a6474cc94df020407d901a4/docs/wiki/rice/palettes/Rice-clay.pdf) |
+| Blue & vermilion · 蓝与朱红 | `accessible` | [PNG](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/6bd06ffaf241287a1a6474cc94df020407d901a4/docs/wiki/rice/palettes/Rice-accessible.png) | [PDF](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/6bd06ffaf241287a1a6474cc94df020407d901a4/docs/wiki/rice/palettes/Rice-accessible.pdf) |
+| Classic · 经典蓝橙 | `classic` | [PNG](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/6bd06ffaf241287a1a6474cc94df020407d901a4/docs/wiki/rice/palettes/Rice-classic.png) | [PDF](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/6bd06ffaf241287a1a6474cc94df020407d901a4/docs/wiki/rice/palettes/Rice-classic.pdf) |
+
+**Change only the colors.** In the [palette preview build](https://github.com/Wzhennan-icmm/GenoAstra/tree/139912ae735c3f6b691db3315183fe5f062b7417), open **共线性区域** on Linux, Windows 11 (WSL2) or macOS. Choose a palette and export the current view as SVG. This keeps the original alignment and block files intact. The interactive view colors ribbons by orientation. Classic is the software default.
+
+**Recreate Figure 2.** Download [Rice-palettes.zip](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/6bd06ffaf241287a1a6474cc94df020407d901a4/docs/wiki/rice/palettes/Rice-palettes.zip) for all six SVGs, six vector PDFs and the [drawing script](https://github.com/Wzhennan-icmm/GenoAstra/blob/6bd06ffaf241287a1a6474cc94df020407d901a4/docs/wiki/rice/rice_ribbons.py). Extract the bundle and place the unopened [Rice-data.zip](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/9635dc3825ca147abc974b34f86dbd875c16bb38/docs/wiki/rice/Rice-data.zip) beside the script. Run `python3 rice_ribbons.py` with Python 3.9 or later to regenerate the SVGs. The script uses the archived blocks and checks all 882 ribbon paths across palettes. Add `--publish` with `rsvg-convert` installed to render PNGs and PDFs.
+
+For other data sets, `--color-by label --ribbon-palette estuary` uses the same four color classes in the command-line plotter. Run `genoastra plot` on a copy of the results with the original filtering and ordering options. It rebuilds the block tables and summary as well as the figure.
 
 ## Reproduce the analysis
 
