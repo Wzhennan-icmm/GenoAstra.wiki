@@ -1,4 +1,4 @@
-[GenoAstra applications](https://github.com/Wzhennan-icmm/GenoAstra/wiki) · [Orthology guide](https://github.com/Wzhennan-icmm/GenoAstra/blob/main/ORTHOLOGY.md)
+[GenoAstra applications](https://github.com/Wzhennan-icmm/GenoAstra/wiki) · [Orthology guide](https://github.com/Wzhennan-icmm/GenoAstra/blob/main/ORTHOLOGY.md) · [Download rice data](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/9635dc3825ca147abc974b34f86dbd875c16bb38/docs/wiki/rice/Rice-data.zip)
 
 ## 稻属共线性与系统发生分析
 
@@ -18,6 +18,10 @@ The focal comparison involves six of the eleven taxa. **X** comprises *O. sativa
 
 The larger, synteny-screened sample favors **B**. The 171-locus maximum-likelihood tree places *O. glumipatula* sister to the combined X + Y clade. We used *Leersia perrieri* to root the display.
 
+![Maximum-likelihood tree of ten Oryza species and Leersia perrieri inferred from 171 loci](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/9635dc3825ca147abc974b34f86dbd875c16bb38/docs/wiki/rice/Rice-171.png)
+
+**Figure 1.** The highlighted branch unites X and Y. IQ-TREE recovered all eight internal splits of the 173-locus tree after removal of two loci. Labels give ultrafast bootstrap support (%). Branch lengths are schematic.
+
 **Rooted topology of the 171-locus tree** · Newick, with branch lengths and support labels omitted
 
 ```text
@@ -34,7 +38,7 @@ In the original 100-window panel, `locus_0057` spans **chromosome 7, positions 6
 | Same loci plus window 57 | 32 | B · 88% | 99.22% |
 | Synteny requirement without the flank cutoff | 34 | B · 92% | 99.63% |
 
-IQ-TREE percentages are ultrafast bootstrap support for the inferred split. The BPP column gives the frequency of **class B** across four chains under a constrained outgroup, irrespective of the rest of the tree. These quantities answer different questions.
+IQ-TREE percentages are ultrafast bootstrap support for the inferred split. The BPP column gives the frequency of **class B** across four chains under a constrained outgroup, irrespective of the rest of the tree. A class frequency summarizes this local relationship across sampled trees. It can be higher than the frequency of any single complete tree.
 
 Removing window 15 or 26 individually from the 31-locus panel also produced B in IQ-TREE. Several loci could therefore change this short internal branch. The one-base shortfall concerns **flanking evidence**. The extracted reference window still contains 1,000 bases. We excluded window 57 under the prespecified rule and report its addition only as a sensitivity test.
 
@@ -50,11 +54,13 @@ We sampled 1,000 bp windows on *O. sativa* using seed 37 for the first 100 and 4
 
 Each refit omitted one reference chromosome. The refits share loci and measure sensitivity to chromosome choice. The two sets of 180 differ in composition. Within the first 180 projections alone, 51 passed synteny screening (B, 85%) and 47 also passed the flank check (B, 97%).
 
-**BPP 4.8.8** used the multispecies coalescent (A01, JC69) with *L. perrieri* constrained as the outgroup for these comparisons. All sampled trees for the 180 synteny and 173 flanked panels fell in class B under the initial population-size prior. Without transitions among focal topologies, mixing could not be verified. Changing the θ prior from `IG(3, 0.002)` to `IG(3, 0.02)` yielded B frequencies of 97.10% and 95.10%, respectively. The 31-locus result was more sensitive, falling to 62.04%. Some chain diagnostics remained outside target ranges, so the frequencies warrant caution. Each baseline species contributed one assembly. The model assumes no recombination within loci and free recombination among loci. The 10 kb spacing rule cannot guarantee independence.
+**BPP 4.8.8** used the multispecies coalescent (A01, JC69) with *L. perrieri* constrained as the outgroup for these comparisons. All sampled trees for the 180 synteny and 173 flanked panels fell in class B under the initial population-size prior. Without transitions among focal topologies, mixing could not be verified. Changing the θ prior from `IG(3, 0.002)` to `IG(3, 0.02)` yielded B frequencies of 97.10% and 95.10%, respectively. For the 31-locus panel, the frequency of B fell from 96.78% to 62.04% under the same prior change. Some chain diagnostics remained outside target ranges, so the frequencies warrant caution. 
+
+The model assumes no recombination within loci and free recombination among loci. The 10 kb spacing rule cannot guarantee independence.
 
 ## Whole-genome checks for competing copies
 
-A one-to-one alignment can hide other placements. We replayed **all 750 candidates** with GenoAstra `--orthology auto` to test the screen used before multiple alignment. For every window, the software checked 11 self matches, 10 reference-to-query matches and 10 return matches, giving 23,250 query–genome comparisons. Four assemblies (Osat, Ogla, Olon and Obra) supplied extra records beyond their 12 chromosomes.
+Filtering an alignment to one-to-one matches can hide competing copies. We replayed **all 750 candidates** with GenoAstra `--orthology auto` to test the screen used before multiple alignment. For every window, the software checked 11 self matches, 10 reference-to-query matches and 10 return matches, giving 23,250 query–genome comparisons. Four assemblies (Osat, Ogla, Olon and Obra) supplied extra records beyond their 12 chromosomes.
 
 1. Recover the expected placement on the correct strand, covering at least 80% of both the query and predicted interval.
 2. Check for other placements covering at least 80% of the query. For divergent matches, lower the 80% identity cutoff to the weakest segment in the expected chain, down to a floor of 70%.
@@ -89,7 +95,11 @@ IQ-TREE 2.0.7 used GTR+G, seed 37 and 1,000 ultrafast bootstrap replicates. All 
 
 The 11 assemblies contributed 132 nuclear chromosomes totaling 3,627,335,998 bp. Ten comparisons against Nipponbare and ten between adjacent rows shared one pair, giving 19 distinct comparisons. The one-to-one filtered alignments yielded **4,971 blocks** with a minimum span of 100 kb on both genomes and a maximum chaining gap of 250 kb.
 
-The ten adjacent comparisons yielded 2,939 blocks. Of these, 882 had at least 250 kb of summed aligned reference sequence, including 63 in reverse orientation. A block can span unaligned gaps. Reverse orientation alone does not establish an inversion.
+![Chromosome synteny across the eleven assemblies with 882 blocks linking adjacent rows](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/9635dc3825ca147abc974b34f86dbd875c16bb38/docs/wiki/rice/Rice-synteny.png)
+
+**Figure 2.** Each row represents an assembly and each column a chromosome number. Ribbons connect adjacent assemblies. Teal and orange mark forward and reverse blocks between chromosomes with the same number. Purple and magenta mark the corresponding orientations between different chromosome numbers.
+
+The ten adjacent comparisons yielded 2,939 blocks. The plot shows the 882 blocks with at least 250 kb of summed aligned reference sequence, including 63 in reverse orientation. A block can span unaligned gaps. Reverse orientation alone does not establish an inversion.
 
 Ten assemblies came from Ensembl Plants release 62. We obtained *O. longistaminata* W11 from NCBI. The baseline analysis used one assembly per species.
 
@@ -109,6 +119,20 @@ Ten assemblies came from Ensembl Plants release 62. We obtained *O. longistamina
 
 ## Reproduce the analysis
 
+### Download the results
+
+[**Rice-data.zip**](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/9635dc3825ca147abc974b34f86dbd875c16bb38/docs/wiki/rice/Rice-data.zip) contains 44 files (858,905 bytes compressed). The archive includes assembly accessions and source URLs, synteny blocks, both candidate tables, per-window decisions, IQ-TREE trees, BPP summaries and chain diagnostics. Download the original assemblies separately using the links in `assemblies/baseline_11.tsv`.
+
+**Archive SHA-256**
+
+```text
+e5fafc115cbccf57f38f011d5cb8b17d50f448e8a32f01103880b554739c6445
+```
+
+After extracting the archive, run `sha256sum -c SHA256SUMS` from its root to verify the files. To inspect window 57, find `locus_0057` and `Obra` in `original/flanks.tsv`. For windows 292 and 320, compare `independent/changes.tsv` with `iqtree/auto.txt` and `iqtree/flanked.txt`.
+
+### Replay the orthology screen
+
 Use a build with the [automatic orthology module](https://github.com/Wzhennan-icmm/GenoAstra/blob/1817b8f39adc9019cf67f6fc571a41edd530de77/ORTHOLOGY.md) and install NCBI BLAST+. Use the [input preparation scripts](https://github.com/Wzhennan-icmm/GenoAstra/tree/708f97aa94803c5a5d6bc8e95df2c3c7fe7527a4/bench) and [pairwise workflow](https://github.com/Wzhennan-icmm/GenoAstra/blob/54d3285406d9e01275905b454783cb94f0651582/.github/workflows/oryzeae-pairs.yml) to prepare the alignment directory `run` and full FASTAs under `input`. Keep the assembly IDs and record names unchanged.
 
 To draw and screen the original panel, run this command from the analysis directory.
@@ -122,6 +146,6 @@ genoastra orthology -o run --tree-ref Osat --orthology auto \
   --output-dir run/original-auto -t 4
 ```
 
-To replay the independent panel from its candidate table, replace `--loci 100 --locus-len 1000 --seed 37` with `--candidates independent/candidates.tsv` and select a fresh output directory. Use the full candidate table to recover the exclusions. The retained-only `loci.tsv` omits them. To resample from scratch, the [independent sampling workflow](https://github.com/Wzhennan-icmm/GenoAstra/blob/14a2e1e6c4e00f508ee7e189acd79cc823e6fe2a/.github/workflows/resample.yml) excludes every original window before drawing the new pool. Changing the seed alone cannot ensure that separation.
+To replay the independent panel from the extracted archive, replace `--loci 100 --locus-len 1000 --seed 37` with `--candidates independent/candidates.tsv` and select a fresh output directory. For the original panel, use `--candidates original/candidates.tsv`. Use the full candidate table to recover the exclusions. The retained-only `loci.tsv` omits them. To resample from scratch, the [independent sampling workflow](https://github.com/Wzhennan-icmm/GenoAstra/blob/14a2e1e6c4e00f508ee7e189acd79cc823e6fe2a/.github/workflows/resample.yml) excludes every original window before drawing the new pool. Changing the seed alone cannot ensure that separation.
 
 The command above ends with locus screening. The archived [BPP workflow](https://github.com/Wzhennan-icmm/GenoAstra/blob/3ad8f6736f371326903aebb5837f4d96d5c1779f/.github/workflows/resample-bpp.yml), [automatic audit](https://github.com/Wzhennan-icmm/GenoAstra/blob/13faec783356e657a8bfd649ef91ae889be92972/.github/workflows/auto_rice.yml) and [matched IQ-TREE analysis](https://github.com/Wzhennan-icmm/GenoAstra/blob/f5662e64fdab9e3988819ed5e76b71ac067bfcc4/sensitivity.py) document the downstream comparisons.
