@@ -10,9 +10,9 @@ How much can one genomic window change a species tree? This case study follows 1
 
 **[Primate phylogenomics · 55 种灵长类的系统发生与共线性](https://github.com/Wzhennan-icmm/GenoAstra/wiki/Primate-phylogenomics)**
 
-Compare two non-overlapping samples of nuclear loci in 55 primates. Inspect the IQ-TREE and BPP estimates, compare splits with a published tree and explore chromosome synteny in 12 representative genomes.
+Compare IQ-TREE and BPP estimates across locus counts in 55 primates. Trace 937 shared blocks through 12 genome assemblies in one synteny map.
 
-对照 256 个原始窗口和 384 个新窗口，复核 55 种灵长类的物种树、争议分支及 12 个代表物种的全基因组共线性。
+比较不同位点数下 55 种灵长类的 IQ-TREE 与 BPP 结果，在一张共线性图上追踪 12 个物种共有的 937 个区块。
 
 ### Software documentation
 
