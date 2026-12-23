@@ -2,8 +2,6 @@
 
 [GenoAstra applications](https://github.com/Wzhennan-icmm/GenoAstra/wiki) · [Orthology guide](https://github.com/Wzhennan-icmm/GenoAstra/blob/main/ORTHOLOGY.md) · [Download rice data](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/9635dc3825ca147abc974b34f86dbd875c16bb38/docs/wiki/rice/Rice-data.zip)
 
-## 稻属共线性与系统发生分析
-
 在 10 个稻属物种和外群 *Leersia perrieri* 中，我们用两批互不重叠的窗口，检验直系同源筛选对系统树的影响。原始面板中，第 57 号窗口仅因一侧共线支持少 1 bp 而被排除。重新纳入该窗口后，串联树中南美野生稻（*O. glumipatula*）的位置发生改变。在独立抽取的 650 个窗口中，共线性筛选后的数据同样支持重新纳入该窗口时的拓扑 B。在固定的 173 个位点中，自动复核进一步剔除两个位点，余下 171 个位点的 IQ-TREE 树保留了全部 8 个内部分支。
 
 **How much can one window change a tree?** In a small panel, including one borderline locus changed the placement of *Oryza glumipatula*. A separate sample recovered the relationship seen after adding that locus, even though the new sample excluded every original window. We kept the original filtering rule and tested its consequences separately.
