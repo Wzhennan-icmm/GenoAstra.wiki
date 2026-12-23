@@ -26,33 +26,45 @@ For benchmarks, disclose shared samples, reused loci and dependence on the same 
 
 ### Reusable outline
 
-A short page can combine these sections. Keep the names of tools and output files searchable.
+Use the same English headings and navigation links as the three published examples. Number the case in the first heading and retain the existing page address when revising a case. Use a descriptive title for each numbered figure and place the legend and data links below the graphic.
 
 ```markdown
-## Biological question and study system
+## Case N · Study title
 
-Give the principal measurement and the main limitation in two sentences.
+**Summary.** State the principal result, denominator and most important limitation.
 
-[Inputs](...) · [Results](...) · [Source](...)
+[Study design](#study-design) · [Phylogenetic results](#phylogenetic-results) · [Genome synteny](#genome-synteny) · [Interpretation](#interpretation-and-limitations) · [Reproducibility](#data-and-reproducibility)
 
-### Run the example
+[Synteny PDF](...) · [Tree](...) · [Data](...) · [Analysis code](...)
 
-List the software versions, accession manifest and shortest tested command.
+### Study design
 
-### Read the output
+Specify the taxa, reference, inclusion rules and role of each tool.
 
-![Description of the measured result](...)
+### Phylogenetic results
 
-Explain the axes, units, thresholds, missing data and links to underlying values.
+Give the estimates and support measures, followed by sensitivity tests.
 
-### Evaluate robustness
+### Genome synteny
 
-Compare against an explicit baseline. Describe failures, alternative explanations
-and which conclusions require additional samples.
+[![What the tracks and ribbons show](...)](...)
 
-### Data and references
+**Figure N. Descriptive title.** Give the coordinate system, display filters and denominator.
 
-Link the archived commands, logs, checksums, primary papers and previous revision.
+[Vector PDF](...) · [Intervals](...) · [Plotting script](...)
+
+### Interpretation and limitations
+
+Compare the results with a relevant baseline and discuss alternative explanations.
+
+### Data and reproducibility
+
+Link accession versions, checksums, commands, a pinned source and primary references.
+Distinguish verification of archived results from a new analysis.
+
+### 中文摘要
+
+An optional Chinese summary can follow the English analysis.
 ```
 
 ### Before publication
@@ -62,4 +74,4 @@ Link the archived commands, logs, checksums, primary papers and previous revisio
 - Use stable links for results. Preserve earlier versions when replacing a case.
 - Describe unresolved discrepancies in the results section. Cite original papers and release documentation for external claims.
 
-[Primate phylogenomics](https://github.com/Wzhennan-icmm/GenoAstra/wiki/Primate-phylogenomics) · [Rice phylogenomics](https://github.com/Wzhennan-icmm/GenoAstra/wiki/Rice-phylogenomics) · [All applications](https://github.com/Wzhennan-icmm/GenoAstra/wiki/Home)
+[Case 1 · Rice](https://github.com/Wzhennan-icmm/GenoAstra/wiki/Rice-phylogenomics) · [Case 2 · Primates](https://github.com/Wzhennan-icmm/GenoAstra/wiki/Primate-phylogenomics) · [Case 3 · Reticulate evolution](https://github.com/Wzhennan-icmm/GenoAstra/wiki/Reticulate-primate-evolution) · [All applications](https://github.com/Wzhennan-icmm/GenoAstra/wiki/Home)
