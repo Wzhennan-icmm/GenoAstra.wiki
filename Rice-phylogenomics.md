@@ -1,3 +1,5 @@
+## Case 1 · Rice phylogenomics · 稻属共线性与系统发生分析
+
 [GenoAstra applications](https://github.com/Wzhennan-icmm/GenoAstra/wiki) · [Orthology guide](https://github.com/Wzhennan-icmm/GenoAstra/blob/main/ORTHOLOGY.md) · [Download rice data](https://raw.githubusercontent.com/Wzhennan-icmm/GenoAstra/9635dc3825ca147abc974b34f86dbd875c16bb38/docs/wiki/rice/Rice-data.zip)
 
 ## 稻属共线性与系统发生分析
